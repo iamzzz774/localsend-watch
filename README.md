@@ -67,7 +67,7 @@ sh scripts/build_apk.sh
 
 ## 来源与许可证
 
-原创项目代码以 MIT 许可发布。协议参考：LocalSend protocol；主题与页面结构参考官方 LocalSend，图标独立绘制，未复制官方应用源代码或品牌资产。LocalSend 名称属于其原项目，本项目不暗示官方认可。
+原创项目代码以 MIT + NO CLAUDE（MITNC-1.0）许可发布，见 LICENSE。协议参考：LocalSend protocol；主题与页面结构参考官方 LocalSend，图标独立绘制，未复制官方应用源代码或品牌资产。LocalSend 名称属于其原项目，本项目不暗示官方认可。
 
 - 协议：https://github.com/localsend/protocol
 - 官方应用：https://github.com/localsend/localsend
